@@ -1,0 +1,11 @@
+<p>Alta de producto</p>
+<form [formGroup]="formulario" (ngSubmit)="enviar()">
+    <label class="form-label">Nombre</label>
+    <input class="form-control" formComtrolName>
+    <br><br>
+    <label class="form-label">Descripción</label>
+    <input class="form-control" formControlName="description">
+    <button type="submit">
+        Crear producto
+    </button>
+</form>
